@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agatha Hartley Puzzles — Solve a 1932 Murder Case Right Here, Free</title>
+<meta name="description" content="Grand Hotel Mystery Puzzles — free interactive 1932 murder-mystery word searches. Play Case 002 from The Hotel Confesses, The Midnight Express and The Aurelia Vanishes right here. No download needed.">
+<meta name="theme-color" content="#141D2E">
+<meta property="og:title" content="Agatha Hartley Puzzles — Grand Hotel Mystery Puzzles">
+<meta property="og:description" content="Solve a 1932 murder case right here — free. Three playable word-search cases from The Bramwell Files.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141D2E'/%3E%3Crect x='4' y='4' width='56' height='56' fill='none' stroke='%23C8A04A' stroke-width='2'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23F5F1E8' text-anchor='middle'%3EAH%3C/text%3E%3C/svg%3E">
+<style>
+/* ============================================================
+   Agatha Hartley Puzzles — 1932 Art Deco landing (static, no CDN)
+   Palette: cream #F5F1E8 · deep navy #141D2E · crimson #9B1C24 · gold #C8A04A
+   ============================================================ */
+:root{
+  --cream:#F5F1E8; --cream-2:#EDE6D6; --cream-3:#E4DBC6; --paper:#FFFDF7;
+  --navy:#141D2E; --navy-2:#1D2A42; --navy-3:#2A3A58;
+  --crimson:#9B1C24; --crimson-2:#7A131A; --crimson-soft:rgba(155,28,36,.12);
+  --gold:#C8A04A; --gold-2:#E0C079; --gold-3:#F0DFAF; --gold-soft:rgba(200,160,74,.22);
+  --ink:#141D2E; --muted:#5A5E66; --line:rgba(20,29,46,.16);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Liberation Serif","Times New Roman",serif;
+  --sans:"Avenir Next","Segoe UI",system-ui,-apple-system,"Helvetica Neue","Liberation Sans",Arial,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,Consolas,"Liberation Mono",Menlo,monospace;
+  --shadow:0 18px 40px -22px rgba(20,29,46,.45);
+  --radius:2px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;
+  background-image:radial-gradient(1200px 600px at 85% -5%, rgba(200,160,74,.16), transparent 60%),radial-gradient(900px 500px at -10% 30%, rgba(155,28,36,.06), transparent 60%);
+  overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+button{font:inherit;color:inherit}
+a{color:var(--crimson)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:var(--cream);padding:10px 16px;z-index:100}
+.skip:focus{left:8px;top:8px}
+.wrap{width:min(1120px,100% - 22px);margin-inline:auto}
+.kicker{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--crimson);margin:0}
+.mono{font-family:var(--mono);letter-spacing:.06em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+
+/* ---------- site header ---------- */
+.site-head{position:sticky;top:0;z-index:40;background:rgba(245,241,232,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.site-head::after{content:"";display:block;height:2px;background:linear-gradient(90deg,var(--gold) 0 18%,transparent 18% 82%,var(--gold) 82% 100%);opacity:.7}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.monogram{display:grid;place-items:center;width:34px;height:34px;background:var(--navy);color:var(--gold-2);font-family:var(--serif);font-weight:700;font-size:15px;letter-spacing:.02em;border:1px solid var(--gold);box-shadow:inset 0 0 0 2px var(--navy),inset 0 0 0 3px rgba(200,160,74,.55)}
+.brand-text{display:flex;flex-direction:column;line-height:1.05}
+.brand-name{font-family:var(--serif);font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.brand-sub{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--crimson);font-weight:700;margin-top:2px}
+.head-nav{display:none;gap:22px}
+.head-nav a{color:var(--ink);text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 0;border-bottom:1px solid transparent}
+.head-nav a:hover{border-color:var(--gold);color:var(--crimson)}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:11px 20px;border:1px solid transparent;border-radius:var(--radius);font-family:var(--sans);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:transform .12s ease,box-shadow .12s ease,background-color .12s ease;line-height:1.2;text-align:center}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn-primary{background:var(--crimson);color:var(--cream);border-color:var(--crimson-2);box-shadow:0 0 0 1px var(--gold) inset,0 0 0 3px var(--cream) inset,0 0 0 4px var(--gold),0 10px 20px -12px rgba(155,28,36,.8);padding:14px 22px}
+.btn-primary:hover{background:var(--crimson-2)}
+.btn-navy{background:var(--navy);color:var(--cream);border:1px solid var(--navy);box-shadow:inset 0 0 0 1px var(--gold)}
+.btn-navy:hover{background:var(--navy-2)}
+.btn-ghost{background:transparent;color:var(--navy);border:1px solid var(--navy);box-shadow:inset 0 0 0 2px var(--cream),inset 0 0 0 3px rgba(200,160,74,.9)}
+.btn-ghost:hover{background:rgba(20,29,46,.05)}
+.btn-gold{background:var(--gold);color:var(--navy);border-color:#A8832F}
+.btn-gold:hover{background:var(--gold-2)}
+.btn-sm{min-height:36px;padding:7px 13px;font-size:12px;letter-spacing:.08em}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:30px 0 34px}
+.hero-frame{position:relative;border:1px solid var(--gold);padding:26px 20px 28px;background:
+  linear-gradient(var(--cream),var(--cream)) padding-box;box-shadow:0 0 0 1px var(--cream) inset,0 0 0 4px var(--cream),0 0 0 5px rgba(20,29,46,.22)}
+.hero-frame::before,.hero-frame::after{content:"";position:absolute;width:26px;height:26px;border:2px solid var(--crimson);pointer-events:none}
+.hero-frame::before{top:8px;left:8px;border-right:0;border-bottom:0}
+.hero-frame::after{bottom:8px;right:8px;border-left:0;border-top:0}
+.hero-in{display:grid;gap:26px;align-items:center}
+.eyebrow{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 0 10px;font-size:9.5px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--navy);text-align:center;white-space:nowrap}
+.eyebrow .diamond{color:var(--gold);font-size:9px}
+.hero h1{margin:0;font-family:var(--serif);font-weight:700;font-size:clamp(38px,11.4vw,70px);line-height:.96;letter-spacing:-.01em;text-align:center;color:var(--navy);text-wrap:balance}
+.hero h1 em{display:block;font-style:normal;color:var(--crimson);font-weight:700;letter-spacing:.01em}
+.hero-series{margin:12px 0 0;text-align:center;font-family:var(--serif);font-size:clamp(12.5px,3.4vw,14.5px);letter-spacing:.05em;color:var(--navy)}
+.hero-series span{color:var(--muted)}
+.hero-rule{display:flex;align-items:center;gap:10px;margin:18px auto 16px;max-width:420px}
+.hero-rule::before,.hero-rule::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.hero-rule::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.hero-rule span{width:7px;height:7px;background:var(--crimson);transform:rotate(45deg);flex:none}
+.hook{margin:0 auto;text-align:center;font-family:var(--serif);font-size:clamp(21px,6.1vw,32px);line-height:1.22;color:var(--navy);font-weight:600;max-width:620px;text-wrap:balance}
+.hook strong{color:var(--crimson);font-weight:700;font-style:italic}
+.hero-sub{margin:12px auto 0;text-align:center;font-size:15px;color:var(--muted);letter-spacing:.02em}
+.hero-cta{display:flex;flex-direction:column;flex-wrap:wrap;gap:10px;margin:16px auto 0;max-width:420px}
+.hero-cta .btn{white-space:nowrap;padding-left:16px;padding-right:16px}
+.hero-fine{margin:14px 0 0;text-align:center;font-size:13px}
+.hero-fine a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px;font-weight:600}
+.hero-art{position:relative;display:flex;justify-content:center;align-items:center;gap:0;min-height:220px;padding:8px 0 4px}
+.hero-art::before{content:"";position:absolute;left:50%;top:50%;width:360px;height:360px;transform:translate(-50%,-50%);border-radius:50%;
+  background:repeating-conic-gradient(from 0deg at 50% 50%, rgba(200,160,74,.30) 0deg 1.6deg, transparent 1.6deg 9deg);
+  -webkit-mask-image:radial-gradient(circle, transparent 0 46%, #000 47% 63%, transparent 64%);
+  mask-image:radial-gradient(circle, transparent 0 46%, #000 47% 63%, transparent 64%);pointer-events:none}
+.cover{position:relative;margin:0;width:108px;border:1px solid rgba(200,160,74,.9);box-shadow:0 22px 32px -18px rgba(20,29,46,.7),0 0 0 5px var(--cream),0 0 0 6px rgba(20,29,46,.25)}
+.cover img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.cover-1{transform:rotate(-6deg) translateY(6px);z-index:1}
+.cover-2{transform:rotate(0deg) translate(-12px,0);z-index:2}
+.cover-3{transform:rotate(6deg) translate(-24px,8px);z-index:1}
+.cover-cap{position:absolute;left:50%;bottom:-10px;transform:translateX(-50%);background:var(--navy);color:var(--gold-2);font-size:9px;font-weight:700;letter-spacing:.18em;padding:3px 8px;white-space:nowrap;border:1px solid var(--gold)}
+
+/* ---------- deco divider ---------- */
+.deco-div{display:flex;align-items:center;gap:14px;width:min(1120px,100% - 22px);margin:6px auto}
+.deco-div::before,.deco-div::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.deco-div::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.deco-div i{display:flex;gap:7px;align-items:center}
+.deco-div i::before,.deco-div i::after{content:"";width:6px;height:6px;background:var(--crimson);transform:rotate(45deg)}
+.deco-div i span{width:11px;height:11px;border:1.5px solid var(--gold);transform:rotate(45deg);display:block}
+
+/* ---------- sections ---------- */
+.section{padding:38px 0 10px}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 22px}
+.sec-head .kicker{margin-bottom:8px}
+.sec-head h2{margin:0;font-family:var(--serif);font-weight:700;font-size:clamp(26px,7vw,40px);line-height:1.08;color:var(--navy);text-wrap:balance}
+.sec-head p.sub{margin:10px auto 0;color:var(--muted);font-size:15px;max-width:520px}
+
+/* ---------- tabs ---------- */
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:6px;background:var(--navy);border:1px solid var(--gold);box-shadow:0 0 0 4px var(--cream),0 0 0 5px rgba(20,29,46,.18);margin-bottom:20px}
+.tab{appearance:none;border:1px solid transparent;background:transparent;color:var(--cream);padding:10px 4px 9px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;position:relative;border-radius:1px;min-width:0}
+.tab .tk{font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-2);opacity:.9;white-space:nowrap}
+.tab .tt{font-family:var(--serif);font-weight:700;font-size:clamp(14px,4vw,21px);letter-spacing:.02em;line-height:1.15;white-space:nowrap}
+.tab:hover{background:rgba(255,255,255,.06)}
+.tab[aria-selected="true"]{background:var(--cream);color:var(--navy);border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--cream),inset 0 0 0 2px rgba(200,160,74,.55)}
+.tab[aria-selected="true"] .tk{color:var(--crimson)}
+.tab[aria-selected="true"]::after{content:"";position:absolute;left:10px;right:10px;bottom:4px;height:2px;background:linear-gradient(90deg,transparent,var(--crimson),transparent)}
+
+/* ---------- case panel ---------- */
+.panel{display:none}
+.panel.is-active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.case-card{background:var(--paper);border:1px solid var(--line);box-shadow:0 0 0 5px var(--cream),0 0 0 6px var(--gold),var(--shadow);padding:18px 10px 20px;position:relative}
+.case-card::before{content:"";position:absolute;inset:6px;border:1px solid rgba(200,160,74,.45);pointer-events:none}
+.case-head{display:flex;gap:12px;align-items:flex-start;position:relative}
+.case-stamp{flex:none;background:var(--crimson);color:var(--cream);font-family:var(--serif);font-weight:700;text-align:center;padding:8px 8px 7px;line-height:1;border:1px solid var(--crimson-2);box-shadow:inset 0 0 0 1px rgba(245,241,232,.55),inset 0 0 0 2px var(--crimson),0 0 0 1px var(--gold)}
+.case-stamp small{display:block;font-family:var(--sans);font-size:8px;letter-spacing:.22em;font-weight:700;margin-bottom:4px;opacity:.9}
+.case-stamp b{display:block;font-size:24px;letter-spacing:.02em}
+.case-chapter{margin:0;font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--crimson)}
+.case-title{margin:4px 0 0;font-family:var(--serif);font-weight:700;font-size:clamp(23px,6.4vw,32px);line-height:1.08;color:var(--navy);text-wrap:balance}
+.case-blurb{margin:8px 0 0;font-family:var(--serif);font-size:15px;line-height:1.5;color:#2D3445}
+.meta-row{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding-top:12px;border-top:1px double rgba(200,160,74,.75);position:relative}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:4px 9px;border:1px solid var(--line);font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);background:var(--cream);white-space:nowrap}
+.chip-tier{background:var(--navy);color:var(--gold-2);border-color:var(--navy)}
+.chip-par{border-color:var(--crimson);color:var(--crimson)}
+
+.play-grid{display:grid;gap:18px;margin-top:16px}
+.board-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.timer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.timer-label{font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.timer-value{font-family:var(--mono);font-size:20px;font-weight:700;color:var(--navy);letter-spacing:.02em;min-width:96px;font-variant-numeric:tabular-nums}
+.timer.over .timer-value{color:var(--crimson)}
+.timer.done .timer-value{color:var(--crimson)}
+.timer.done .timer-label{color:var(--crimson)}
+.tbtn{appearance:none;border:1px solid var(--navy);background:var(--cream);color:var(--navy);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;cursor:pointer;min-height:34px;border-radius:1px}
+.tbtn:hover{background:var(--navy);color:var(--cream)}
+.tbtn:disabled{opacity:.55;cursor:default}
+.tbtn:disabled:hover{background:var(--cream);color:var(--navy)}
+.tbtn[aria-pressed="true"]{background:var(--navy);color:var(--cream)}
+.progress{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
+.progress .bar{display:block;width:86px;height:7px;background:var(--cream-2);border:1px solid var(--line);overflow:hidden}
+.progress .bar i{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--crimson),var(--gold));transition:width .25s ease}
+
+.board{position:relative;width:100%;max-width:480px;margin-inline:auto}
+.grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:2px;background:var(--navy);padding:4px;border:1px solid var(--navy);box-shadow:0 0 0 2px var(--paper),0 0 0 3px var(--gold);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;position:relative}
+.cell{appearance:none;border:0;padding:0;margin:0;background:var(--paper);color:var(--navy);font-family:var(--serif);font-weight:700;font-size:clamp(19px,5.6vw,27px);line-height:1;aspect-ratio:1;display:grid;place-items:center;cursor:pointer;position:relative;border-radius:0;min-width:0;-webkit-tap-highlight-color:transparent;transition:background-color .1s ease,color .1s ease}
+.cell:nth-child(odd){background:#FBF7EC}
+.cell:hover{background:var(--gold-3)}
+.cell.sel{background:var(--gold);color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.cell.anchor{box-shadow:inset 0 0 0 3px var(--crimson)}
+.cell.found{background:var(--crimson);color:var(--cream);text-shadow:0 1px 0 rgba(0,0,0,.25)}
+.cell.found::after{content:"";position:absolute;left:14%;right:14%;bottom:13%;height:3px;background:var(--gold-2);border-radius:1px;opacity:.95}
+.cell.found.peek{background:#B3242D;box-shadow:inset 0 0 0 2px var(--gold)}
+.cell.leftover{background:var(--gold);color:var(--navy);box-shadow:inset 0 0 0 2px var(--crimson)}
+.cell.leftover::before{content:"";position:absolute;top:5px;right:5px;width:5px;height:5px;background:var(--crimson);transform:rotate(45deg);opacity:.85}
+.cell.miss{animation:shake .28s ease}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+.cell.flash{animation:flash .55s ease}
+@keyframes flash{0%{box-shadow:inset 0 0 0 3px var(--gold)}100%{box-shadow:inset 0 0 0 0 transparent}}
+
+.trace{min-height:2.6em;margin:10px auto 0;text-align:center;font-family:var(--serif);font-size:14px;font-style:italic;color:var(--navy);max-width:480px;line-height:1.35}
+.trace.tracing{font-family:var(--mono);font-style:normal;letter-spacing:.28em;font-weight:700;font-size:16px;color:var(--crimson)}
+.trace.good{color:var(--crimson);font-weight:700}
+.trace.bad{color:var(--muted)}
+
+.board-controls{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:8px}
+.ctl{appearance:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 12px;border:1px solid var(--navy);background:var(--paper);color:var(--navy);font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;cursor:pointer;border-radius:1px}
+.ctl:hover{background:var(--cream-2)}
+.ctl[aria-pressed="true"]{background:var(--gold);border-color:#A8832F;color:var(--navy)}
+.ctl.reveal{border-color:var(--crimson);color:var(--crimson)}
+.ctl.reveal:hover{background:var(--crimson);color:var(--cream)}
+.ctl span[aria-hidden]{font-size:14px;line-height:1}
+
+.solved-banner{margin:12px auto 0;max-width:480px;padding:10px 12px;border:1px solid var(--gold);background:linear-gradient(180deg,rgba(200,160,74,.18),rgba(200,160,74,.06));font-family:var(--serif);font-size:14px;text-align:center;color:var(--navy);line-height:1.4}
+.solved-banner[hidden]{display:none}
+
+/* ---------- side: word bank ---------- */
+.side{display:flex;flex-direction:column;gap:14px;min-width:0}
+.wordbank{border:1px solid var(--line);background:var(--paper);padding:14px 12px 10px;position:relative}
+.wordbank::before{content:"";position:absolute;inset:4px;border:1px solid rgba(200,160,74,.4);pointer-events:none}
+.bank-head{margin:0 0 8px;font-family:var(--serif);font-size:16px;font-weight:700;color:var(--navy);display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;border-bottom:2px solid var(--navy);padding-bottom:7px;position:relative}
+.bank-head::after{content:"";position:absolute;left:0;bottom:-5px;width:38px;height:2px;background:var(--crimson)}
+.bank-head small{font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--crimson)}
+.bank-cols{display:grid;grid-template-columns:1fr;gap:8px 12px;position:relative}
+.bank-cat h5{margin:6px 0 2px;font-family:var(--sans);font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:6px}
+.bank-cat h5::after{content:"";flex:1;height:1px;background:var(--line)}
+.bank-cat ul{list-style:none;margin:0;padding:0}
+.word{display:flex;align-items:center;gap:8px;padding:4px 2px;border-bottom:1px dashed rgba(20,29,46,.12);font-family:var(--serif);font-size:15px;font-weight:600;letter-spacing:.07em;color:var(--navy);cursor:default;line-height:1.2;min-height:28px}
+.word .tick{flex:none;width:16px;height:16px;border:1.5px solid var(--navy);display:grid;place-items:center;font-family:var(--sans);font-size:10px;line-height:1;color:transparent}
+.word .wtext{min-width:0}
+.word .wtag{margin-left:auto;font-family:var(--sans);font-size:8.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson);border:1px solid var(--crimson);padding:1px 5px;display:none}
+.word.found{cursor:pointer}
+.word.found .tick{background:var(--crimson);border-color:var(--crimson);color:var(--cream)}
+.word.found .tick::after{content:"✓"}
+.word.found .wtext{text-decoration:line-through;text-decoration-color:var(--crimson);text-decoration-thickness:2px;color:rgba(20,29,46,.52)}
+.word.reveal-missing .wtag{display:inline-block}
+.word.reveal-missing .wtext{color:var(--crimson);font-style:italic}
+
+.rules{border:1px solid var(--line);background:var(--cream);padding:12px 14px}
+.rules h4{margin:0 0 6px;font-family:var(--serif);font-size:15px;color:var(--navy)}
+.rules ol{margin:0;padding-left:18px;font-size:12.5px;line-height:1.55;color:#333B4B}
+.rules li{margin:2px 0}
+.rules b{color:var(--crimson)}
+
+/* ---------- answer panel ---------- */
+.answer{position:relative;margin-top:14px;border:1px solid var(--crimson);background:linear-gradient(180deg,#FBF3E2,#F7EBD2);padding:16px 14px 14px;max-width:480px;margin-inline:auto;box-shadow:inset 0 0 0 2px var(--paper),inset 0 0 0 3px rgba(200,160,74,.55)}
+.answer[hidden]{display:none}
+.answer-kicker{margin:0 0 8px;font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--crimson);text-align:center}
+.answer h4{margin:0 0 2px;text-align:center;font-family:var(--serif);font-size:21px;color:var(--navy)}
+.answer dl{margin:12px 0 0;display:grid;gap:0}
+.answer .row{display:grid;grid-template-columns:1fr;gap:2px;padding:9px 0;border-top:1px dashed rgba(155,28,36,.35)}
+.answer dt{font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.answer dd{margin:0;font-family:var(--serif);font-size:17px;color:var(--navy);line-height:1.35}
+.answer dd b{color:var(--crimson)}
+.answer dd .letters{font-family:var(--mono);font-size:13.5px;letter-spacing:.12em;color:var(--navy);display:inline-block;word-break:break-word}
+.answer dd small{display:block;font-family:var(--sans);font-size:11px;color:var(--muted);letter-spacing:.02em;margin-top:2px}
+.letter-badge{display:inline-grid;place-items:center;width:34px;height:34px;background:var(--crimson);color:var(--cream);font-family:var(--serif);font-size:21px;font-weight:700;border:1px solid var(--crimson-2);box-shadow:inset 0 0 0 1px rgba(245,241,232,.5),0 0 0 1px var(--gold);vertical-align:middle;margin-right:6px}
+.answer .twist{margin:12px 0 0;padding:10px 12px;border-left:3px solid var(--gold);background:rgba(255,253,247,.75);font-family:var(--serif);font-style:italic;font-size:14px;line-height:1.5;color:#2A3142}
+.answer .twist::before{content:"CASE CLOSED — ";font-style:normal;font-weight:700;font-size:10px;letter-spacing:.18em;color:var(--crimson);font-family:var(--sans)}
+.answer-actions{display:flex;justify-content:center;gap:8px;margin-top:12px}
+
+/* ---------- spoiler modal ---------- */
+.modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:18px}
+.modal[hidden]{display:none}
+.modal-backdrop{position:absolute;inset:0;background:rgba(20,29,46,.78);backdrop-filter:blur(3px)}
+.modal-card{position:relative;background:var(--cream);border:1px solid var(--gold);box-shadow:0 0 0 5px var(--cream),0 0 0 6px var(--crimson),0 30px 60px -20px rgba(0,0,0,.6);max-width:420px;width:100%;padding:24px 20px 20px;text-align:center}
+.modal-card::before{content:"";position:absolute;inset:6px;border:1px solid rgba(200,160,74,.5);pointer-events:none}
+.modal-kicker{margin:0;font-size:10px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--crimson)}
+.modal-card h3{margin:6px 0 8px;font-family:var(--serif);font-size:25px;line-height:1.14;color:var(--navy)}
+.modal-card p{margin:0;font-size:14px;color:#333B4B;line-height:1.5}
+.modal-actions{display:flex;flex-direction:column;gap:10px;margin-top:18px;position:relative}
+.modal-actions .btn{width:100%}
+
+/* ---------- PDF band ---------- */
+.pdf-card{position:relative;display:grid;gap:16px;align-items:center;background:var(--navy);color:var(--cream);border:1px solid var(--gold);box-shadow:0 0 0 5px var(--cream),0 0 0 6px var(--gold),var(--shadow);padding:22px 18px;overflow:hidden}
+.pdf-card::before{content:"";position:absolute;right:-70px;top:-70px;width:230px;height:230px;border-radius:50%;background:repeating-conic-gradient(from 0deg at 50% 50%, rgba(200,160,74,.22) 0deg 2deg, transparent 2deg 12deg);pointer-events:none}
+.pdf-stub{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:96px;height:96px;border:1px dashed var(--gold);color:var(--gold-2);font-family:var(--serif);font-weight:700;text-align:center;line-height:1;position:relative;margin-inline:auto}
+.pdf-stub b{font-size:25px;letter-spacing:.04em}
+.pdf-stub small{font-size:9px;font-family:var(--sans);letter-spacing:.22em;font-weight:700}
+.pdf-card .kicker{color:var(--gold-2)}
+.pdf-card h2{margin:4px 0 6px;font-family:var(--serif);font-size:clamp(24px,6.4vw,34px);line-height:1.08;color:var(--cream)}
+.pdf-card p{margin:0 0 14px;font-size:14.5px;color:#D8D3C6;line-height:1.5}
+.pdf-card .btn{width:100%}
+.pdf-meta{margin:12px 0 0;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-2);font-weight:700;line-height:1.6}
+.pdf-body{position:relative}
+
+/* ---------- books / buy ---------- */
+.books{display:grid;gap:16px;margin-top:4px}
+.book-card{background:var(--paper);border:1px solid var(--line);box-shadow:0 0 0 4px var(--cream),0 0 0 5px rgba(200,160,74,.75);padding:16px 14px 16px;display:grid;grid-template-columns:96px 1fr;column-gap:14px;row-gap:2px;align-items:start}
+.book-cover{grid-row:1 / span 7;width:96px;margin:0;border:1px solid rgba(200,160,74,.8);box-shadow:0 14px 22px -14px rgba(20,29,46,.65)}
+.book-cover img{aspect-ratio:2/3;object-fit:cover;width:100%}
+.book-num{margin:0;font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--crimson)}
+.book-card h3{margin:2px 0 2px;font-family:var(--serif);font-size:clamp(20px,5.4vw,25px);line-height:1.1;color:var(--navy)}
+.book-desc{margin:0;font-size:12.5px;line-height:1.4;color:var(--muted)}
+.book-meta{display:flex;align-items:baseline;gap:8px;margin:6px 0 8px}
+.price{font-family:var(--serif);font-size:23px;font-weight:700;color:var(--navy)}
+.price small{font-family:var(--sans);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.price-soon{font-size:15px;line-height:1.25;color:var(--crimson);letter-spacing:.01em}
+.book-note{grid-column:2;margin:0;font-size:11.5px;line-height:1.4;color:var(--muted)}
+.book-card .btn{grid-column:2;justify-self:start;margin-top:2px}
+.series-strip{margin-top:16px;background:var(--navy);color:var(--cream);border:1px solid var(--gold);padding:18px 16px;display:grid;gap:14px;align-items:center;box-shadow:0 0 0 4px var(--cream),0 0 0 5px rgba(200,160,74,.75)}
+.series-strip .kicker{color:var(--gold-2);margin-bottom:4px}
+.series-strip p{margin:0;font-family:var(--serif);font-size:18px;line-height:1.3}
+.series-strip p strong{color:var(--gold-2)}
+.series-strip .fine{font-family:var(--sans);font-size:11.5px;color:#C9C3B5;margin-top:5px;line-height:1.45}
+.series-strip .btn{width:100%}
+.series-strip .btn-ghost{color:var(--cream);border-color:var(--gold);box-shadow:inset 0 0 0 2px var(--navy),inset 0 0 0 3px rgba(200,160,74,.7)}
+.series-strip .btn-ghost:hover{background:rgba(200,160,74,.15)}
+
+/* ---------- footer ---------- */
+.site-foot{margin-top:44px;background:var(--navy);color:#CFC9BC;padding:28px 0 34px;border-top:3px solid var(--gold)}
+.foot-in{display:grid;gap:10px;text-align:center}
+.foot-brand{font-family:var(--serif);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cream);font-size:15px}
+.foot-brand span{color:var(--gold-2);font-weight:400}
+.site-foot p{margin:0;font-size:12px;line-height:1.55;max-width:640px;margin-inline:auto}
+.site-foot .fine{font-size:11px;color:#938F86;letter-spacing:.04em}
+
+/* ---------- compact mobile rhythm so the whole Case 002 card header + 8×8 grid fits one 390×844 screen ---------- */
+@media (max-width:759px){
+  .hero{padding:22px 0 26px}
+  .hero-frame{padding:20px 18px 22px}
+  .section{padding:30px 0 10px}
+  .tabs{margin-bottom:14px}
+  .case-card{padding-top:14px}
+  .case-title{margin-top:2px}
+  .case-blurb{margin-top:6px;line-height:1.45}
+  .meta-row{margin-top:10px;padding-top:8px}
+  .play-grid{margin-top:8px}
+  .board-top{margin-bottom:4px}
+}
+
+/* ---------- responsive ---------- */
+@media (min-width:560px){
+  .hero-cta{flex-direction:row;justify-content:center;max-width:none}
+  .hero-cta .btn{flex:0 0 auto}
+  .cover{width:132px}
+  .cover-2{transform:rotate(0deg) translate(-16px,0)}
+  .cover-3{transform:rotate(6deg) translate(-32px,8px)}
+  .cover-1{transform:rotate(-6deg) translateY(6px)}
+  .hero-art{min-height:260px}
+  .hero-art::before{width:430px;height:430px}
+  .bank-cols{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pdf-card{grid-template-columns:110px 1fr;padding:28px 26px}
+  .pdf-card .btn{width:auto}
+  .series-strip{grid-template-columns:1fr auto;padding:20px 22px}
+  .series-strip .btn{width:auto}
+  .answer .row{grid-template-columns:150px 1fr;align-items:baseline;gap:10px}
+  .modal-actions{flex-direction:row-reverse}
+}
+@media (min-width:760px){
+  .head-nav{display:flex}
+  .hero{padding:38px 0 30px}
+  .hero-frame{padding:40px 40px 38px}
+  .hero-in{grid-template-columns:1.1fr .9fr;gap:24px}
+  .eyebrow,.hero h1,.hero-series,.hook,.hero-sub{text-align:left;margin-left:0;margin-right:0}
+  .eyebrow{justify-content:flex-start}
+  .hero-rule{margin-left:0;margin-right:0}
+  .hero-cta{justify-content:flex-start}
+  .hero-cta .btn{flex:0 0 auto}
+  .eyebrow{font-size:10.5px;letter-spacing:.24em}
+  .hero-fine{text-align:left}
+  .cover{width:150px}
+  .cover-1{transform:rotate(-6deg) translate(10px,6px)}
+  .cover-2{transform:rotate(0deg) translate(-4px,0)}
+  .cover-3{transform:rotate(6deg) translate(-18px,10px)}
+  .hero-art{min-height:300px}
+  .hero-art::before{width:520px;height:520px}
+  .books{grid-template-columns:1fr 1fr}
+  .case-card{padding:26px 26px 24px}
+  .section{padding:48px 0 12px}
+  .tabs{max-width:640px;margin-left:auto;margin-right:auto}
+}
+@media (min-width:1000px){
+  .books{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .book-card{grid-template-columns:84px 1fr;column-gap:12px}
+  .book-cover{width:84px}
+  .play-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:26px;align-items:start}
+  .board{max-width:500px}
+  .side{gap:16px}
+  .cell{font-size:29px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#playground">Skip to the free puzzle</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="Agatha Hartley Puzzles — home">
+      <span class="monogram" aria-hidden="true">AH</span>
+      <span class="brand-text"><span class="brand-name">Agatha Hartley</span><span class="brand-sub">Puzzles</span></span>
+    </a>
+    <nav class="head-nav" aria-label="Primary">
+      <a href="#playground">Play free</a>
+      <a href="#pdf">Free PDF</a>
+      <a href="#books">The books</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-frame">
+        <div class="hero-in">
+          <div class="hero-copy">
+            <p class="eyebrow"><span>Grand Hotel Mystery Puzzles</span><span class="diamond" aria-hidden="true">◆</span><span>1932</span></p>
+            <h1 id="hero-title">Agatha Hartley <em>Puzzles</em></h1>
+            <p class="hero-series">Grand Hotel Mystery Puzzles <span>· The Bramwell Files</span></p>
+            <div class="hero-rule" aria-hidden="true"><span></span></div>
+            <p class="hook">Solve a 1932 Murder Case Right Here — <strong>Free</strong></p>
+            <p class="hero-sub">No download needed. Pick a case below.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#playground" data-open-book="1">Play Book 1 · The Hotel</a>
+              <a class="btn btn-ghost" href="#playground" data-open-book="2">Play Book 2 · Night Train</a>
+              <a class="btn btn-ghost" href="#playground" data-open-book="3">Play Book 3 · The Aurelia</a>
+            </div>
+            <p class="hero-fine"><a href="sample_3_cases.pdf" download="sample_3_cases.pdf">↓ Prefer paper? All three cases as a free PDF</a></p>
+          </div>
+          <div class="hero-art">
+            <figure class="cover cover-1"><img src="assets/cover_hotel_confesses.jpg" width="600" height="900" alt="Cover of The Hotel Confesses, Book 1 of the Bramwell Files"><span class="cover-cap">BOOK 1 · $9.99</span></figure>
+            <figure class="cover cover-2"><img src="assets/cover_midnight_express.jpg" width="600" height="900" alt="Cover of The Midnight Express, Book 2 of the Bramwell Files"><span class="cover-cap">BOOK 2 · $9.99</span></figure>
+            <figure class="cover cover-3"><img src="assets/cover_aurelia.jpg" width="600" height="900" alt="Cover of The Aurelia Vanishes, Book 3 of the Bramwell Files"><span class="cover-cap">BOOK 3 · JAN 3, 2027</span></figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="deco-div" aria-hidden="true"><i><span></span></i></div>
+
+  <!-- ================= PLAYGROUND ================= -->
+  <section id="playground" class="section" aria-labelledby="play-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="kicker">Case 002 · Free Interactive Sample</p>
+        <h2 id="play-title">Pick a case. Solve it right here.</h2>
+        <p class="sub">One case from each of the three books. Find the listed words, spot the one that is missing, and read the twist the case was hiding.</p>
+      </header>
+
+      <div class="tabs" role="tablist" aria-label="Choose a case">
+        <button class="tab" id="tab-1" role="tab" aria-selected="true" aria-controls="panel-1" data-tab="1" aria-label="Book 1 · The Hotel Confesses — Case 002">
+          <span class="tk">Book 1</span><span class="tt">The Hotel</span>
+        </button>
+        <button class="tab" id="tab-2" role="tab" aria-selected="false" aria-controls="panel-2" data-tab="2" tabindex="-1" aria-label="Book 2 · The Midnight Express — Case 002">
+          <span class="tk">Book 2</span><span class="tt">Night Train</span>
+        </button>
+        <button class="tab" id="tab-3" role="tab" aria-selected="false" aria-controls="panel-3" data-tab="3" tabindex="-1" aria-label="Book 3 · The Aurelia Vanishes — Case 002">
+          <span class="tk">Book 3</span><span class="tt">The Aurelia</span>
+        </button>
+      </div>
+
+      <div id="panels" class="panels"></div>
+    </div>
+  </section>
+
+  <div class="deco-div" aria-hidden="true"><i><span></span></i></div>
+
+  <!-- ================= PDF ================= -->
+  <section id="pdf" class="section" aria-labelledby="pdf-title">
+    <div class="wrap">
+      <div class="pdf-card">
+        <div class="pdf-stub" aria-hidden="true"><b>PDF</b><small>FREE · 6 PAGES</small></div>
+        <div class="pdf-body">
+          <p class="kicker">Print Edition · Free Sample</p>
+          <h2 id="pdf-title">Take the three cases with you.</h2>
+          <p>All three Case 002 puzzles exactly as printed, each with its answer key, the confession letter and the <em>CASE CLOSED</em> twist — ready to print on paper.</p>
+          <a class="btn btn-gold" href="sample_3_cases.pdf" download="sample_3_cases.pdf">↓ Download 3 Free Cases (PDF)</a>
+          <p class="pdf-meta">6 pages · Book 1 case + answer · Book 2 case + answer · Book 3 case + answer · Links to the books inside</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BOOKS ================= -->
+  <section id="books" class="section" aria-labelledby="books-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="kicker">The Books · 120 Cases Each</p>
+        <h2 id="books-title">Finished the sample? The whole series is waiting.</h2>
+        <p class="sub">Every case is a one-page mystery: a scene, a grid, one missing word, and a letter that spells out the Mastermind's confession.</p>
+      </header>
+
+      <div class="books">
+        <article class="book-card" aria-labelledby="b1-title">
+          <figure class="book-cover"><img src="assets/cover_hotel_confesses.jpg" width="600" height="900" alt="Cover of The Hotel Confesses"></figure>
+          <p class="book-num">Book 1 · The Hotel Confesses</p>
+          <h3 id="b1-title">The Hotel Confesses</h3>
+          <p class="book-desc">120 Murder Mystery Word Search Cases in a 1932 Grand Hotel</p>
+          <div class="book-meta"><span class="price">$9.99</span> <small>paperback</small></div>
+          <a class="btn btn-navy btn-sm" href="https://www.amazon.com/dp/B0HYCGPFQD" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="book-card" aria-labelledby="b2-title">
+          <figure class="book-cover"><img src="assets/cover_midnight_express.jpg" width="600" height="900" alt="Cover of The Midnight Express"></figure>
+          <p class="book-num">Book 2 · The Midnight Express</p>
+          <h3 id="b2-title">The Midnight Express</h3>
+          <p class="book-desc">120 Murder Mystery Word Search Cases on a 1932 Night Train</p>
+          <div class="book-meta"><span class="price">$9.99</span> <small>paperback</small></div>
+          <a class="btn btn-navy btn-sm" href="https://www.amazon.com/dp/B0HYDTM57W" target="_blank" rel="noopener noreferrer">View on Amazon <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="book-card" aria-labelledby="b3-title">
+          <figure class="book-cover"><img src="assets/cover_aurelia.jpg" width="600" height="900" alt="Cover of The Aurelia Vanishes"></figure>
+          <p class="book-num">Book 3 · The Aurelia Vanishes</p>
+          <h3 id="b3-title">The Aurelia Vanishes</h3>
+          <p class="book-desc">120 Murder Mystery Word Search Cases on a 1932 Ocean Liner</p>
+          <div class="book-meta"><span class="price price-soon">Coming January 3, 2027</span></div>
+          <p class="book-note">The finale of the Bramwell Files. Not on Amazon yet — check back on release day.</p>
+        </article>
+      </div>
+
+      <div class="series-strip">
+        <div>
+          <p class="kicker">The Full Series · The Bramwell Files</p>
+          <p><strong>Buy 2 or more, save 5%</strong> — take Books 1 and 2 now and follow the confession from Case 001 to Case 120; Book 3 joins the shelf on January 3, 2027.</p>
+          <p class="fine">Grand Hotel Mystery Puzzles · Vol. 1 &amp; Vol. 2 · Paperback · $9.99 each on Amazon · Vol. 3 arrives January 3, 2027</p>
+        </div>
+        <a class="btn btn-ghost" href="https://www.amazon.com/dp/B0HYCT27B7" target="_blank" rel="noopener noreferrer">Shop the Full Series <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">Agatha Hartley <span>· The Bramwell Files</span></div>
+    <p>Free sample: Case 002 from <em>The Hotel Confesses</em> (Book 1), <em>The Midnight Express</em> (Book 2) and <em>The Aurelia Vanishes</em> (Book 3). Grids, word lists, answers and twists are reproduced from the printed interiors, letter for letter.</p>
+    <p class="fine">© 2026 Agatha Hartley · A static page — no trackers, no accounts, no forms.</p>
+  </div>
+</footer>
+
+<!-- ================= SPOILER MODAL ================= -->
+<div class="modal" id="spoiler-modal" hidden>
+  <div class="modal-backdrop" data-modal-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="spoiler-title" aria-describedby="spoiler-desc">
+    <p class="modal-kicker">Spoiler Alert</p>
+    <h3 id="spoiler-title">Reveal the answer to Case 002?</h3>
+    <p id="spoiler-desc">This shows the missing word, the leftover letters that name the culprit, the confession letter, and how the case closes.</p>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-primary" data-modal-confirm>Reveal the answer</button>
+      <button type="button" class="btn btn-ghost" data-modal-close>Not yet — keep playing</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var CASES = [{"book":1,"book_title":"The Hotel Confesses","book_subtitle":"Book 1 of the Bramwell Files","book_key":"hotel","case_no":2,"page":15,"chapter":"CHAPTER I  ·  LOBBY & PARLOR","title":"Cigar Ash in the Palm Pot","blurb":"The parlor palms are dusted every morning, yet today one pot holds a cigar stub still warm. The desk register shows a guest who never signed in.","tier":"EASY","par_time":"2:30","n":8,"nwords":12,"dirs":["E","S","SE"],"dir_arrows":"→↓↘","grid":[["H","A","N","D","B","E","L","L"],["T","E","A","C","U","P","F","A"],["A","R","P","S","T","A","I","N"],["D","T","H","O","T","A","B","D"],["C","I","G","A","R","R","R","I"],["U","A","V","R","A","C","E","N"],["P","E","N","A","Y","H","H","G"],["N","N","S","E","N","C","A","B"]],"bank":{"locations":["DIVAN","ARCH","PORCH","LANDING"],"tools":["CIGAR","TRAY","HANDBELL","CANE"],"clues":["TEA CUP","BUTTON","STAIN","FIBRE"]},"bank_norm":{"locations":["DIVAN","ARCH","PORCH","LANDING"],"tools":["CIGAR","TRAY","HANDBELL","CANE"],"clues":["TEACUP","BUTTON","STAIN","FIBRE"]},"category_labels":["LOCATIONS","OBJECTS & TOOLS","CLUES & EVIDENCE"],"placements":[{"word":"HANDBELL","display":"HANDBELL","r":0,"c":0,"dir":"E","arrow":"→"},{"word":"LANDING","display":"LANDING","r":0,"c":7,"dir":"S","arrow":"↓"},{"word":"TEACUP","display":"TEA CUP","r":1,"c":0,"dir":"E","arrow":"→"},{"word":"CIGAR","display":"CIGAR","r":4,"c":0,"dir":"E","arrow":"→"},{"word":"DIVAN","display":"DIVAN","r":3,"c":0,"dir":"SE","arrow":"↘"},{"word":"FIBRE","display":"FIBRE","r":1,"c":6,"dir":"S","arrow":"↓"},{"word":"PORCH","display":"PORCH","r":2,"c":2,"dir":"SE","arrow":"↘"},{"word":"STAIN","display":"STAIN","r":2,"c":3,"dir":"E","arrow":"→"},{"word":"ARCH","display":"ARCH","r":3,"c":5,"dir":"S","arrow":"↓"},{"word":"CANE","display":"CANE","r":4,"c":0,"dir":"SE","arrow":"↘"},{"word":"TRAY","display":"TRAY","r":3,"c":4,"dir":"S","arrow":"↓"}],"missing":"BUTTON","missing_display":"BUTTON","confession_box":2,"confession_letter":"N","leftover_letters":"ARTHURPENNSCAB","leftover_cells":[[2,0],[2,1],[3,1],[3,2],[5,0],[5,3],[6,0],[6,1],[7,0],[7,1],[7,2],[7,5],[7,6],[7,7]],"culprit_display":"ARTHUR PENN'S CAB","culprit_key":"CULPRIT","case_closed":"The cigar stub was a cover: the pot also hid a button torn from a bellhop's coat, and the guest who never signed arrived and left in Arthur Penn's cab.","amazon":"https://www.amazon.com/dp/B0HYCGPFQD","price":"$9.99","cover":"assets/cover_hotel_confesses.jpg","answer_key_page":142},{"book":2,"book_title":"The Midnight Express","book_subtitle":"Book 2 of the Bramwell Files","book_key":"night_train","case_no":2,"page":15,"chapter":"CHAPTER I  ·  SLEEPER CAR 1","title":"Punched Twice at Twelve Twelve","blurb":"At 12:12 the conductor walks Sleeper Car One and finds one slip punched twice - in a berth whose passenger swears nobody has knocked. The corridor clock has not lost a minute since Bramwell.","tier":"EASY","par_time":"2:30","n":8,"nwords":12,"dirs":["E","S","SE"],"dir_arrows":"→↓↘","grid":[["W","P","E","N","C","I","L","R"],["K","A","E","X","L","L","I","O"],["A","N","Y","D","T","T","N","O"],["T","E","W","B","E","R","T","M"],["E","L","V","A","I","P","A","E"],["B","R","U","S","H","L","O","T"],["T","A","R","I","F","F","L","T"],["E","R","U","N","N","E","R","E"]],"bank":{"locations":["BERTH","ROOMETTE","PANE","DEPOT"],"tools":["RUNNER","PENCIL","BRUSH","BASIN"],"clues":["TARIFF","EXTRA","WAY BILL","LINT"]},"bank_norm":{"locations":["BERTH","ROOMETTE","PANE","DEPOT"],"tools":["RUNNER","PENCIL","BRUSH","BASIN"],"clues":["TARIFF","EXTRA","WAYBILL","LINT"]},"category_labels":["PLACES & FIXTURES","OBJECTS & TOOLS","CLUES & EVIDENCE"],"placements":[{"word":"ROOMETTE","display":"ROOMETTE","r":0,"c":7,"dir":"S","arrow":"↓"},{"word":"WAYBILL","display":"WAY BILL","r":0,"c":0,"dir":"SE","arrow":"↘"},{"word":"PENCIL","display":"PENCIL","r":0,"c":1,"dir":"E","arrow":"→"},{"word":"RUNNER","display":"RUNNER","r":7,"c":1,"dir":"E","arrow":"→"},{"word":"TARIFF","display":"TARIFF","r":6,"c":0,"dir":"E","arrow":"→"},{"word":"BASIN","display":"BASIN","r":3,"c":3,"dir":"S","arrow":"↓"},{"word":"BRUSH","display":"BRUSH","r":5,"c":0,"dir":"E","arrow":"→"},{"word":"DEPOT","display":"DEPOT","r":2,"c":3,"dir":"SE","arrow":"↘"},{"word":"EXTRA","display":"EXTRA","r":0,"c":2,"dir":"SE","arrow":"↘"},{"word":"LINT","display":"LINT","r":0,"c":6,"dir":"S","arrow":"↓"},{"word":"PANE","display":"PANE","r":0,"c":1,"dir":"S","arrow":"↓"}],"missing":"BERTH","missing_display":"BERTH","confession_box":2,"confession_letter":"H","leftover_letters":"KELLATTWELVE","leftover_cells":[[1,0],[1,2],[1,4],[1,5],[2,0],[2,5],[3,0],[3,2],[4,0],[4,1],[4,2],[7,0]],"culprit_display":"KELL AT TWELVE","culprit_key":"CULPRIT / CLUE","case_closed":"Two punch holes, one slip: the same ticket had been clipped again at 12:12 so an extra berth could ride as a spare, and it was Kell at twelve who held the third punch.","amazon":"https://www.amazon.com/dp/B0HYDTM57W","price":"$9.99","cover":"assets/cover_midnight_express.jpg","answer_key_page":142},{"book":3,"book_title":"The Aurelia Vanishes","book_subtitle":"Book 3 of the Bramwell Files","book_key":"aurelia","case_no":2,"page":15,"chapter":"CHAPTER I  ·  PROMENADE & PURSER","title":"The Pencil Drawing Behind the Keys","blurb":"Day 1, 21:15. Behind the key rack a folded sketch shows Cabin 4 with two doors, drawn in a clerk's neat hand. The night ledger is open, and nobody will say whose pencil made it.","tier":"EASY","par_time":"2:30","n":8,"nwords":12,"dirs":["E","S","SE"],"dir_arrows":"→↓↘","grid":[["S","P","A","R","D","E","C","K"],["D","U","S","T","E","R","L","M"],["E","U","K","A","H","I","I","A"],["R","N","E","E","D","V","N","R"],["A","G","T","F","Y","E","I","R"],["S","S","C","R","A","T","C","H"],["E","O","V","E","Y","R","A","K"],["R","P","O","M","A","D","E","G"]],"bank":{"locations":["ENTRY","SPAR DECK","CLINIC","A DECK"],"tools":["ERASER","RIVET","POMADE","DUSTER"],"clues":["DUE FARE","SCRATCH","KEY TAG","SKETCH"]},"bank_norm":{"locations":["ENTRY","SPARDECK","CLINIC","ADECK"],"tools":["ERASER","RIVET","POMADE","DUSTER"],"clues":["DUEFARE","SCRATCH","KEYTAG","SKETCH"]},"category_labels":["DECKS & CABINS","GEAR & RIGGING","CLUES & LOGS"],"placements":[{"word":"SPARDECK","display":"SPAR DECK","r":0,"c":0,"dir":"E","arrow":"→"},{"word":"DUEFARE","display":"DUE FARE","r":1,"c":0,"dir":"SE","arrow":"↘"},{"word":"SCRATCH","display":"SCRATCH","r":5,"c":1,"dir":"E","arrow":"→"},{"word":"CLINIC","display":"CLINIC","r":0,"c":6,"dir":"S","arrow":"↓"},{"word":"DUSTER","display":"DUSTER","r":1,"c":0,"dir":"E","arrow":"→"},{"word":"ERASER","display":"ERASER","r":2,"c":0,"dir":"S","arrow":"↓"},{"word":"KEYTAG","display":"KEY TAG","r":2,"c":2,"dir":"SE","arrow":"↘"},{"word":"POMADE","display":"POMADE","r":7,"c":1,"dir":"E","arrow":"→"},{"word":"ADECK","display":"A DECK","r":2,"c":3,"dir":"SE","arrow":"↘"},{"word":"ENTRY","display":"ENTRY","r":2,"c":0,"dir":"SE","arrow":"↘"},{"word":"RIVET","display":"RIVET","r":1,"c":5,"dir":"S","arrow":"↓"}],"missing":"SKETCH","missing_display":"SKETCH","confession_box":2,"confession_letter":"H","leftover_letters":"MHARGROVE","leftover_cells":[[1,7],[2,4],[2,7],[3,7],[4,1],[4,7],[6,1],[6,2],[6,3]],"culprit_display":"M HARGROVE","culprit_key":"CULPRIT","case_closed":"The SKETCH was a tracing of the Cabin 4 door copied on key-rack paper: M HARGROVE drew it to see who would notice a second way in.","amazon":null,"price":null,"cover":"assets/cover_aurelia.jpg","answer_key_page":144}];
+
+  var ARROW = {E:"→", S:"↓", SE:"↘", SW:"↙", W:"←", N:"↑", NE:"↗", NW:"↖"};
+  var VEC = {E:[0,1], S:[1,0], SE:[1,1], SW:[1,-1], W:[0,-1], N:[-1,0], NE:[-1,1], NW:[-1,-1]};
+  var CAT_KEYS = ["locations","tools","clues"];
+  var DEFAULT_TRACE = "Drag across a word — or tap its first letter, then its last.";
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function esc(s){ return String(s).replace(/[&<>"']/g, function(ch){ return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[ch]; }); }
+  function pad(n){ return (n<10?"0":"")+n; }
+  function fmtClock(sec){ sec = Math.max(0, sec); var m = Math.floor(sec/60), s = Math.floor(sec%60); var t = Math.floor((sec - Math.floor(sec))*10); return pad(m)+":"+pad(s)+"."+t; }
+  function parsePar(str){ var p = str.split(":"); return parseInt(p[0],10)*60 + parseInt(p[1],10); }
+  function keyOf(r,c){ return r+","+c; }
+  function same(a,b){ return a && b && a.r===b.r && a.c===b.c; }
+
+  var panels = {};      /* bookNo -> state */
+  var activeBook = 1;
+  var modal = document.getElementById("spoiler-modal");
+  var modalPending = null, modalReturnFocus = null;
+
+  /* ---------------- build one panel ---------------- */
+  function buildPanel(c){
+    var n = c.n;
+    var total = c.placements.length; /* 11 hidden words (12 listed) */
+    var panel = document.createElement("article");
+    panel.className = "panel";
+    panel.id = "panel-" + c.book;
+    panel.setAttribute("role", "tabpanel");
+    panel.setAttribute("aria-labelledby", "tab-" + c.book);
+    panel.dataset.book = c.book;
+
+    var gridHTML = "";
+    for(var r=0;r<n;r++){
+      for(var col=0;col<n;col++){
+        gridHTML += '<button type="button" class="cell" role="gridcell" data-r="'+r+'" data-c="'+col+'" aria-label="Row '+(r+1)+', column '+(col+1)+': '+esc(c.grid[r][col])+'">'+esc(c.grid[r][col])+'</button>';
+      }
+    }
+
+    var bankHTML = "";
+    for(var i=0;i<CAT_KEYS.length;i++){
+      var cat = CAT_KEYS[i];
+      var words = c.bank[cat], norms = c.bank_norm[cat];
+      bankHTML += '<div class="bank-cat"><h5>'+esc(c.category_labels[i])+'</h5><ul>';
+      for(var w=0;w<words.length;w++){
+        bankHTML += '<li class="word" data-word="'+esc(norms[w])+'"><span class="tick" aria-hidden="true"></span><span class="wtext">'+esc(words[w])+'</span><span class="wtag">Missing</span></li>';
+      }
+      bankHTML += '</ul></div>';
+    }
+
+    var chipRow = '<span class="chip chip-tier">'+esc(c.tier)+'</span>'+
+      '<span class="chip">'+c.n+' × '+c.n+'</span>'+
+      '<span class="chip">'+c.nwords+' words</span>'+
+      '<span class="chip">Dirs '+esc(c.dir_arrows.split("").join(" "))+'</span>'+
+      '<span class="chip chip-par">Par '+esc(c.par_time)+'</span>';
+
+    panel.innerHTML =
+      '<div class="case-card">'+
+        '<div class="case-head">'+
+          '<div class="case-stamp" aria-hidden="true"><small>CASE</small><b>'+String(c.case_no).padStart(3,"0")+'</b></div>'+
+          '<div class="case-headtext">'+
+            '<p class="case-chapter">'+esc(c.chapter.replace(/\s*·\s*/g," · "))+'</p>'+
+            '<h3 class="case-title">'+esc(c.title)+'</h3>'+
+            '<p class="case-blurb">'+esc(c.blurb)+'</p>'+
+          '</div>'+
+        '</div>'+
+        '<div class="meta-row">'+chipRow+'</div>'+
+        '<div class="play-grid">'+
+          '<div class="board-wrap">'+
+            '<div class="board-top">'+
+              '<div class="timer" data-timer-box>'+
+                '<span class="timer-label" data-timer-label>Par time</span>'+
+                '<span class="timer-value" data-timer-value role="timer" aria-live="off">--:--</span>'+
+                '<button type="button" class="tbtn" data-timer-toggle aria-pressed="false">Start</button>'+
+                '<button type="button" class="tbtn" data-timer-reset aria-label="Reset timer" title="Reset timer">↺</button>'+
+              '</div>'+
+              '<div class="progress"><span data-progress-text>0 / '+total+' found</span><span class="bar" aria-hidden="true"><i data-progress-bar></i></span></div>'+
+            '</div>'+
+            '<div class="board">'+
+              '<div class="grid" role="grid" aria-label="Word search grid, '+n+' by '+n+'" data-grid>'+gridHTML+'</div>'+
+            '</div>'+
+            '<p class="trace" data-trace aria-live="polite">'+DEFAULT_TRACE+'</p>'+
+            '<div class="solved-banner" data-solved hidden></div>'+
+            '<div class="board-controls">'+
+              '<button type="button" class="ctl" data-hint aria-pressed="false"><span aria-hidden="true">✦</span> Hint: highlight leftover letters</button>'+
+              '<button type="button" class="ctl reveal" data-reveal><span aria-hidden="true">🔓</span> Reveal answer — spoiler</button>'+
+              '<button type="button" class="ctl" data-reset><span aria-hidden="true">↺</span> Reset case</button>'+
+            '</div>'+
+            '<div class="answer" data-answer hidden>'+
+              '<p class="answer-kicker">Case Closed · Answer · '+esc(c.book_title)+'</p>'+
+              '<h4>'+esc(c.title)+'</h4>'+
+              '<dl>'+
+                '<div class="row"><dt>Missing word</dt><dd><b>'+esc(c.missing_display)+'</b><small>the one listed word that is not in the grid — its last letter is the confession letter</small></dd></div>'+
+                '<div class="row"><dt>Leftover letters → '+esc(c.culprit_key)+'</dt><dd><span class="letters">'+esc(c.leftover_letters)+'</span><br><b>'+esc(c.culprit_display)+'</b><small>read the unused cells left to right, top to bottom</small></dd></div>'+
+                '<div class="row"><dt>Confession letter</dt><dd><span class="letter-badge">'+esc(c.confession_letter)+'</span>Write it in <b>Confession Box #'+c.confession_box+'</b><small>the last letter of the missing word</small></dd></div>'+
+              '</dl>'+
+              '<p class="twist">'+esc(c.case_closed)+'</p>'+
+              '<div class="answer-actions"><button type="button" class="btn btn-ghost btn-sm" data-hide-answer>Hide answer</button></div>'+
+            '</div>'+
+          '</div>'+
+          '<aside class="side">'+
+            '<div class="wordbank">'+
+              '<h4 class="bank-head">Find these '+c.nwords+' words <small>one is missing…</small></h4>'+
+              '<div class="bank-cols">'+bankHTML+'</div>'+
+            '</div>'+
+            '<div class="rules">'+
+              '<h4>How a case closes</h4>'+
+              '<ol>'+
+                '<li>Circle the listed words — straight lines only: '+esc(c.dir_arrows.split("").join(" "))+' (either direction counts here).</li>'+
+                '<li>One listed word is <b>not</b> in the grid. That is your <b>missing word</b>.</li>'+
+                '<li>The letters left over spell the <b>culprit</b>: read them left to right, top to bottom.</li>'+
+                '<li>Take the <b>last letter</b> of the missing word and write it in <b>Confession Box #'+c.confession_box+'</b>.</li>'+
+              '</ol>'+
+            '</div>'+
+          '</aside>'+
+        '</div>'+
+      '</div>';
+
+    return panel;
+  }
+
+  /* ---------------- wire interactions ---------------- */
+  function initPanel(c){
+    var panel = document.getElementById("panel-" + c.book);
+    var gridEl = panel.querySelector("[data-grid]");
+    var cells = gridEl.querySelectorAll(".cell");
+    var cellMap = {};
+    cells.forEach(function(el){
+      var r = +el.dataset.r, col = +el.dataset.c;
+      cellMap[keyOf(r,col)] = el;
+      el.dataset.letter = c.grid[r][col];
+    });
+    var traceEl = panel.querySelector("[data-trace]");
+    var answerEl = panel.querySelector("[data-answer]");
+    var solvedEl = panel.querySelector("[data-solved]");
+    var progressText = panel.querySelector("[data-progress-text]");
+    var progressBar = panel.querySelector("[data-progress-bar]");
+    var hintBtn = panel.querySelector("[data-hint]");
+    var revealBtn = panel.querySelector("[data-reveal]");
+    var resetBtn = panel.querySelector("[data-reset]");
+    var timerBox = panel.querySelector("[data-timer-box]");
+    var timerLabel = panel.querySelector("[data-timer-label]");
+    var timerValue = panel.querySelector("[data-timer-value]");
+    var timerToggle = panel.querySelector("[data-timer-toggle]");
+    var timerReset = panel.querySelector("[data-timer-reset]");
+    var wordItems = panel.querySelectorAll(".word");
+    var parSec = parsePar(c.par_time);
+    var total = c.placements.length;
+
+    /* placements lookup */
+    var placementCells = {};
+    c.placements.forEach(function(p){
+      var dr = VEC[p.dir][0], dc = VEC[p.dir][1], arr = [];
+      for(var k=0;k<p.word.length;k++){ arr.push({r: p.r+dr*k, c: p.c+dc*k}); }
+      placementCells[p.word] = arr;
+    });
+    var leftoverSet = {};
+    c.leftover_cells.forEach(function(rc){ leftoverSet[keyOf(rc[0], rc[1])] = true; });
+
+    var st = {
+      found: {}, foundCount: 0, hintOn: false, revealed: false, solved: false,
+      timer: {running:false, started:false, elapsed:0, stamp:0, tick:0},
+      sel: {active:false, pointerId:null, start:null, end:null, tapStart:null},
+      preview: [], anchorEl: null
+    };
+    panels[c.book] = {c:c, panel:panel, st:st, els:{grid:gridEl, cellMap:cellMap, trace:traceEl, answer:answerEl, solved:solvedEl,
+      progressText:progressText, progressBar:progressBar, hintBtn:hintBtn, revealBtn:revealBtn, timerBox:timerBox,
+      timerLabel:timerLabel, timerValue:timerValue, timerToggle:timerToggle, wordItems:wordItems, parSec:parSec, total:total,
+      placementCells:placementCells, leftoverSet:leftoverSet}};
+
+    /* ---- trace & messages ---- */
+    function setTrace(text, cls, tracing){
+      traceEl.textContent = text;
+      traceEl.className = "trace" + (cls ? " " + cls : "") + (tracing ? " tracing" : "");
+    }
+    function resetTrace(){ setTrace(DEFAULT_TRACE, "", false); }
+
+    /* ---- timer ---- */
+    function renderTimer(){
+      var rem = parSec - st.timer.elapsed;
+      timerBox.classList.toggle("over", rem <= 0 && !st.solved);
+      timerBox.classList.toggle("done", !!st.solved);
+      if(st.solved){
+        timerLabel.textContent = "Solved in";
+        timerValue.textContent = fmtClock(st.timer.elapsed);
+        timerToggle.textContent = "Solved";
+        timerToggle.disabled = true;
+        timerToggle.setAttribute("aria-pressed", "false");
+        timerReset.disabled = false;
+        return;
+      }
+      timerToggle.disabled = false;
+      timerLabel.textContent = rem > 0 ? "Par time" : "Par passed";
+      timerValue.textContent = fmtClock(rem > 0 ? rem : 0);
+      timerToggle.textContent = st.timer.running ? "Pause" : (st.timer.started ? "Resume" : "Start");
+      timerToggle.setAttribute("aria-pressed", st.timer.running ? "true" : "false");
+    }
+    function timerLoop(){
+      if(!st.timer.running) return;
+      st.timer.elapsed = (Date.now() - st.timer.stamp)/1000;
+      renderTimer();
+      if(!st.solved) st.timer.tick = setTimeout(timerLoop, 100);
+    }
+    function startTimer(){
+      if(st.solved || st.timer.running) return;
+      st.timer.running = true; st.timer.started = true; st.timer.stamp = Date.now() - st.timer.elapsed*1000;
+      renderTimer(); timerLoop();
+    }
+    function pauseTimer(){
+      if(!st.timer.running) return;
+      st.timer.elapsed = (Date.now() - st.timer.stamp)/1000;
+      st.timer.running = false; clearTimeout(st.timer.tick); renderTimer();
+    }
+    function stopTimer(){
+      if(st.timer.running){ st.timer.elapsed = (Date.now() - st.timer.stamp)/1000; }
+      st.timer.running = false; clearTimeout(st.timer.tick); renderTimer();
+    }
+    function resetTimer(){
+      st.timer.running = false; st.timer.started = false; st.timer.elapsed = 0; clearTimeout(st.timer.tick); renderTimer();
+    }
+    timerToggle.addEventListener("click", function(){ if(st.timer.running) pauseTimer(); else startTimer(); });
+    timerReset.addEventListener("click", function(){ resetTimer(); st.timer.started = false; renderTimer(); });
+
+    /* ---- progress ---- */
+    function renderProgress(){
+      progressText.textContent = st.foundCount + " / " + total + " found";
+      progressBar.style.width = Math.round(st.foundCount/total*100) + "%";
+    }
+
+    /* ---- leftover hint ---- */
+    function applyLeftover(on){
+      st.hintOn = on;
+      hintBtn.setAttribute("aria-pressed", on ? "true" : "false");
+      cells.forEach(function(el){
+        var k = keyOf(+el.dataset.r, +el.dataset.c);
+        if(on && leftoverSet[k]) el.classList.add("leftover"); else el.classList.remove("leftover");
+      });
+    }
+    hintBtn.addEventListener("click", function(){
+      applyLeftover(!st.hintOn);
+      if(st.hintOn){
+        setTrace("Gold-diamond cells belong to no listed word. Read them left → right, top → bottom to spell the culprit.", "good", false);
+      } else if(!st.solved){
+        resetTrace();
+      }
+    });
+
+    /* ---- selection helpers ---- */
+    function clearPreview(){
+      st.preview.forEach(function(el){ el.classList.remove("sel","peek"); });
+      st.preview = [];
+    }
+    function showLine(cellList, chars){
+      clearPreview();
+      cellList.forEach(function(el){ if(!el.classList.contains("found")) el.classList.add("sel"); else el.classList.add("peek"); st.preview.push(el); });
+      if(chars) setTrace(chars, "", true);
+    }
+    function clearAnchor(){
+      if(st.anchorEl){ st.anchorEl.classList.remove("anchor"); st.anchorEl = null; }
+    }
+    function lineBetween(a, b){
+      var dr = b.r - a.r, dc = b.c - a.c;
+      if(dr !== 0 && dc !== 0 && Math.abs(dr) !== Math.abs(dc)) return null;
+      var sr = dr === 0 ? 0 : (dr > 0 ? 1 : -1), sc = dc === 0 ? 0 : (dc > 0 ? 1 : -1);
+      var len = Math.max(Math.abs(dr), Math.abs(dc)) + 1, out = [];
+      for(var k=0;k<len;k++){ out.push({r: a.r + sr*k, c: a.c + sc*k}); }
+      return out;
+    }
+    function cellsOf(line){ return line.map(function(p){ return cellMap[keyOf(p.r,p.c)]; }); }
+    function lettersOf(line){ return line.map(function(p){ return c.grid[p.r][p.c]; }).join(""); }
+    function sameLine(a, b){
+      if(!a || !b || a.length !== b.length) return false;
+      var fwd = true, rev = true;
+      for(var i=0;i<a.length;i++){
+        var ai = a[i], bi = b[i], br = b[b.length - 1 - i];
+        if(ai.r !== bi.r || ai.c !== bi.c) fwd = false;
+        if(ai.r !== br.r || ai.c !== br.c) rev = false;
+      }
+      return fwd || rev;
+    }
+
+    function flashMiss(line){
+      if(reduceMotion) return;
+      cellsOf(line).forEach(function(el){ el.classList.remove("miss"); void el.offsetWidth; el.classList.add("miss"); setTimeout(function(){ el.classList.remove("miss"); }, 320); });
+    }
+
+    function resolveSelection(line){
+      var cellsSel = cellsOf(line);
+      var letters = lettersOf(line);
+      clearAnchor();
+      if(line.length < 3){
+        setTrace("Words run at least three letters — try a longer line.", "bad", false);
+        clearPreview(); resetTrace(); return;
+      }
+      for(var i=0;i<c.placements.length;i++){
+        var p = c.placements[i];
+        if(sameLine(placementCells[p.word], line)){
+          if(st.found[p.word]){ setTrace("Already found: " + p.display, "bad", false); clearPreview(); return; }
+          markFound(p);
+          return;
+        }
+      }
+      /* not a placement: maybe a listed word's cells? or a miss */
+      setTrace("Not on the list — “" + letters + "” isn’t one of the hidden words.", "bad", false);
+      flashMiss(line);
+      clearPreview();
+    }
+
+    function markFound(p){
+      st.found[p.word] = true; st.foundCount++;
+      clearPreview();
+      placementCells[p.word].forEach(function(rc){
+        var el = cellMap[keyOf(rc.r, rc.c)];
+        el.classList.add("found"); el.classList.remove("sel", "peek");
+      });
+      wordItems.forEach(function(li){ if(li.dataset.word === p.word) li.classList.add("found"); });
+      renderProgress();
+      if(st.foundCount === total){ onSolved(p); }
+      else {
+        setTrace("Found " + p.display + "!  " + st.foundCount + " of " + total + " hidden words.", "good", false);
+      }
+    }
+
+    function onSolved(last){
+      st.solved = true;
+      stopTimer();
+      applyLeftover(true);
+      solvedEl.hidden = false;
+      solvedEl.textContent = "★ All " + total + " hidden words found — the leftover letters are highlighted. One listed word is not in the grid: that is your MISSING WORD.";
+      setTrace("Case cracked? Check the answer — or read the leftover letters yourself.", "good", false);
+      if(!st.revealed) revealBtn.classList.add("pulse");
+    }
+
+    /* ---- pointer handling: drag OR tap first → tap last ---- */
+    gridEl.addEventListener("pointerdown", function(e){
+      var el = e.target.closest ? e.target.closest(".cell") : null;
+      if(!el || el.parentElement !== gridEl) return;
+      if(e.pointerType === "mouse" && e.button !== 0) return;
+      e.preventDefault();
+      if(!st.timer.started && !st.solved) startTimer();
+      var r = +el.dataset.r, col = +el.dataset.c;
+      st.sel.active = true; st.sel.pointerId = e.pointerId;
+      st.sel.start = {r:r, c:col}; st.sel.end = {r:r, c:col};
+      try{ gridEl.setPointerCapture(e.pointerId); }catch(_e){}
+      clearPreview(); clearAnchor();
+      if(!el.classList.contains("found")){ el.classList.add("sel"); st.preview.push(el); }
+      setTrace(c.grid[r][col], "", true);
+    });
+
+    gridEl.addEventListener("pointermove", function(e){
+      if(!st.sel.active || e.pointerId !== st.sel.pointerId) return;
+      var under = document.elementFromPoint(e.clientX, e.clientY);
+      var el = under && under.closest ? under.closest(".cell") : null;
+      if(!el || el.parentElement !== gridEl) return;
+      var p = {r:+el.dataset.r, c:+el.dataset.c};
+      if(same(p, st.sel.start)){
+        st.sel.end = p; showLine([cellMap[keyOf(p.r,p.c)]], c.grid[p.r][p.c]); return;
+      }
+      var line = lineBetween(st.sel.start, p);
+      if(!line) return; /* not aligned: keep the last valid line */
+      st.sel.end = p;
+      showLine(cellsOf(line), lettersOf(line));
+    });
+
+    function finishPointer(e){
+      if(!st.sel.active) return;
+      st.sel.active = false;
+      try{ gridEl.releasePointerCapture(e.pointerId); }catch(_e){}
+    }
+
+    gridEl.addEventListener("pointerup", function(e){
+      if(!st.sel.active || e.pointerId !== st.sel.pointerId) return;
+      var start = st.sel.start, end = st.sel.end;
+      finishPointer(e);
+      if(!start || !end) return;
+      if(!same(start, end)){
+        /* drag selection completed */
+        var line = lineBetween(start, end);
+        clearPreview();
+        if(line) resolveSelection(line);
+        return;
+      }
+      /* single-cell press: tap mode */
+      clearPreview();
+      var tappedEl = cellMap[keyOf(start.r, start.c)];
+      if(st.sel.tapStart && same(st.sel.tapStart, start)){
+        st.sel.tapStart = null; clearAnchor(); resetTrace();
+        return;
+      }
+      if(st.sel.tapStart){
+        var a = st.sel.tapStart;
+        var ln = lineBetween(a, start);
+        if(ln && ln.length > 1){
+          st.sel.tapStart = null;
+          resolveSelection(ln);
+        } else {
+          st.sel.tapStart = start; clearAnchor(); st.anchorEl = tappedEl; tappedEl.classList.add("anchor");
+          setTrace("Start at “" + c.grid[start.r][start.c] + "” — now tap the last letter.", "", false);
+        }
+        return;
+      }
+      st.sel.tapStart = start; clearAnchor();
+      st.anchorEl = tappedEl; tappedEl.classList.add("anchor");
+      setTrace("Start at “" + c.grid[start.r][start.c] + "” — now tap the last letter of the word.", "", false);
+    });
+    gridEl.addEventListener("pointercancel", function(e){ if(st.sel.active){ finishPointer(e); clearPreview(); } });
+    gridEl.addEventListener("contextmenu", function(e){ e.preventDefault(); });
+
+    /* tap a found word in the list → flash its cells */
+    wordItems.forEach(function(li){
+      li.addEventListener("click", function(){
+        var w = li.dataset.word;
+        if(!st.found[w]) return;
+        placementCells[w].forEach(function(rc){
+          var el = cellMap[keyOf(rc.r, rc.c)];
+          el.classList.remove("peek","flash"); void el.offsetWidth; el.classList.add("peek","flash");
+          setTimeout(function(){ el.classList.remove("peek","flash"); }, 700);
+        });
+      });
+    });
+
+    /* ---- reveal / spoiler gate ---- */
+    function showAnswer(){
+      st.revealed = true;
+      answerEl.hidden = false;
+      if(!st.hintOn) applyLeftover(true);
+      wordItems.forEach(function(li){
+        if(li.dataset.word === c.missing) li.classList.add("reveal-missing");
+      });
+      revealBtn.textContent = "🔓 Answer shown — hide it";
+      revealBtn.setAttribute("aria-expanded", "true");
+      if(answerEl.scrollIntoView) answerEl.scrollIntoView({block:"nearest", behavior: reduceMotion ? "auto" : "smooth"});
+    }
+    function hideAnswer(){
+      st.revealed = false;
+      answerEl.hidden = true;
+      wordItems.forEach(function(li){ li.classList.remove("reveal-missing"); });
+      revealBtn.innerHTML = '<span aria-hidden="true">🔓</span> Reveal answer — spoiler';
+      revealBtn.setAttribute("aria-expanded", "false");
+    }
+    revealBtn.setAttribute("aria-expanded", "false");
+    revealBtn.addEventListener("click", function(){
+      if(st.revealed){ hideAnswer(); return; }
+      openSpoilerModal(c.book);
+    });
+    panel.querySelector("[data-hide-answer]").addEventListener("click", hideAnswer);
+
+    panels[c.book].showAnswer = showAnswer;
+    panels[c.book].hideAnswer = hideAnswer;
+
+    /* ---- reset ---- */
+    resetBtn.addEventListener("click", function(){
+      st.found = {}; st.foundCount = 0; st.solved = false;
+      clearPreview(); clearAnchor();
+      st.sel = {active:false, pointerId:null, start:null, end:null, tapStart:null};
+      cells.forEach(function(el){ el.classList.remove("found","sel","peek","leftover","anchor","miss","flash"); });
+      wordItems.forEach(function(li){ li.classList.remove("found","reveal-missing"); });
+      applyLeftover(false);
+      solvedEl.hidden = true;
+      hideAnswer();
+      resetTimer();
+      renderProgress();
+      resetTrace();
+    });
+
+    /* initial paint */
+    renderTimer(); renderProgress();
+    return st;
+  }
+
+  /* ---------------- spoiler modal ---------------- */
+  function openSpoilerModal(bookNo){
+    modalPending = bookNo;
+    modalReturnFocus = document.activeElement;
+    modal.hidden = false;
+    var confirmBtn = modal.querySelector("[data-modal-confirm]");
+    var cancelBtn = modal.querySelector("[data-modal-close].btn");
+    if(cancelBtn) cancelBtn.focus(); else confirmBtn.focus();
+  }
+  /* simpler explicit handlers (avoid double toggle): */
+  modal.addEventListener("click", function(e){
+    var t = e.target;
+    if(t.closest("[data-modal-confirm]")){
+      var b = modalPending; modal.hidden = true; modalPending = null;
+      if(modalReturnFocus && modalReturnFocus.focus) modalReturnFocus.focus();
+      modalReturnFocus = null;
+      if(b && panels[b] && panels[b].showAnswer) panels[b].showAnswer();
+      return;
+    }
+    if(t.closest("[data-modal-close]")){
+      modal.hidden = true; modalPending = null;
+      if(modalReturnFocus && modalReturnFocus.focus) modalReturnFocus.focus();
+      modalReturnFocus = null;
+    }
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape" && !modal.hidden){
+      modal.hidden = true; modalPending = null;
+      if(modalReturnFocus && modalReturnFocus.focus) modalReturnFocus.focus();
+      modalReturnFocus = null;
+    }
+    if(e.key === "Tab" && !modal.hidden){
+      var f = modal.querySelectorAll("button");
+      if(!f.length) return;
+      var first = f[0], last = f[f.length-1];
+      if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+      else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+    }
+  });
+
+  /* ---------------- tabs ---------------- */
+  var tabs = document.querySelectorAll('[role="tab"]');
+  function activateTab(bookNo, focus){
+    activeBook = bookNo;
+    tabs.forEach(function(tb){
+      var on = +tb.dataset.tab === bookNo;
+      tb.setAttribute("aria-selected", on ? "true" : "false");
+      tb.tabIndex = on ? 0 : -1;
+      if(on && focus) tb.focus();
+    });
+    document.querySelectorAll(".panel").forEach(function(pn){
+      pn.classList.toggle("is-active", +pn.dataset.book === bookNo);
+    });
+  }
+  tabs.forEach(function(tb, idx){
+    tb.addEventListener("click", function(){ activateTab(+tb.dataset.tab, false); });
+    tb.addEventListener("keydown", function(e){
+      if(e.key !== "ArrowLeft" && e.key !== "ArrowRight" && e.key !== "Home" && e.key !== "End") return;
+      e.preventDefault();
+      var next; /* loop through the 3 book tabs */
+      if(e.key === "Home") next = 0;
+      else if(e.key === "End") next = tabs.length - 1;
+      else next = (idx + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
+      activateTab(+tabs[next].dataset.tab, true);
+    });
+  });
+  document.querySelectorAll("[data-open-book]").forEach(function(a){
+    a.addEventListener("click", function(){ activateTab(+a.dataset.openBook, false); });
+  });
+
+  /* ---------------- boot ---------------- */
+  var host = document.getElementById("panels");
+  CASES.forEach(function(c){
+    var panel = buildPanel(c);
+    host.appendChild(panel);
+    initPanel(c);
+  });
+  activateTab(1, false);
+  var hm = /^#book-(\d)$/.exec(location.hash);
+  if(hm && document.getElementById("panel-" + hm[1])) activateTab(+hm[1], false);
+})();
+</script>
+</body>
+</html>
